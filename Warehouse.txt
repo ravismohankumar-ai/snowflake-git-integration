@@ -5,15 +5,11 @@ CREATE WAREHOUSE IF NOT EXISTS xs_warehouse
   AUTO_RESUME = TRUE
 INITIALLY_SUSPENDED=TRUE;
 
-
-
-
-
 CREATE OR ALTER WAREHOUSE <name>
      [ [ WITH ] objectProperties ]
      [ objectParams ]
 
-     
+  --added new line for reference   
 
 objectProperties ::=
   WAREHOUSE_TYPE = { STANDARD | 'SNOWPARK-OPTIMIZED' }
